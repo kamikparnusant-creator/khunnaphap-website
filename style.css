@@ -241,7 +241,6 @@ body.is-scrolled .site-header{box-shadow:0 6px 24px #2d213e14;border-bottom-colo
 #poster-dialog[open]::backdrop{animation:backdrop-in .35s ease;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 @keyframes dialog-in{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
 @keyframes backdrop-in{from{opacity:0}to{opacity:1}}
-#opening-status{font-weight:600}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after,::details-content{animation:none!important;transition:none!important}.services-list li:hover,.branch-card:hover,.faq details:hover,.button:hover{transform:none}}
 ::view-transition-old(root){animation:.28s ease-in both vt-out}
 ::view-transition-new(root){animation:.5s cubic-bezier(.22,1,.36,1) both vt-in}
